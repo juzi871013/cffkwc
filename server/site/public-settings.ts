@@ -33,8 +33,8 @@ type CacheEntry = {
 const CACHE_TTL_MS = 60_000;
 let settingsCache: CacheEntry | null = null;
 
-export const DEFAULT_FOOTER_TEXT = "© 2026 CFFK 基于 GitHub 开源";
-export const DEFAULT_SUPPORT_CONTACT = "TG互助群|https://t.me/edgeKeyGroup";
+export const DEFAULT_FOOTER_TEXT = "© 2020 BY ";
+export const DEFAULT_SUPPORT_CONTACT = "发卡网|https://faka.mt4.uk";
 
 const defaultSettings: SiteSettingRecord = {
   id: 1,
