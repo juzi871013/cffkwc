@@ -50,12 +50,12 @@ describe("localized site settings", () => {
     logo: null,
     logoIcon: null,
     notice: "中文公告",
-    supportContact: "TG互助群|https://t.me/example",
+    supportContact: "发卡网|https://faka.mt4.uk",
     footerText: "中文页脚",
     orderNotice: "中文提示",
     headCode: null,
     footerCode: null,
-    translationsJson: JSON.stringify({ "en-US": { subtitle: "EN subtitle", notice: "EN notice", supportContact: "Telegram support|https://t.me/example" } }),
+    translationsJson: JSON.stringify({ "en-US": { subtitle: "EN subtitle", notice: "EN notice", supportContact: "发卡网 support|https://faka.mt4.uk" } }),
     registrationEnabled: false,
     timezone: "Asia/Shanghai",
     createdAt: new Date(0),
@@ -68,8 +68,8 @@ describe("localized site settings", () => {
     expect(site.subtitle["zh-CN"]).toBe("中文副标题");
     expect(site.subtitle["zh-TW"]).toBe("中文副标题");
     expect(site.notice["en-US"]).toBe("EN notice");
-    expect(site.supportContact["en-US"]).toBe("Telegram support|https://t.me/example");
-    expect(site.supportContact["zh-CN"]).toBe("TG互助群|https://t.me/example");
+    expect(site.supportContact["en-US"]).toBe("发卡网 support|https://faka.mt4.uk");
+    expect(site.supportContact["zh-CN"]).toBe("发卡网|https://faka.mt4.uk");
     expect(site.footerText["en-US"]).toBe("中文页脚");
     expect(site.orderNotice["en-US"]).toBe("中文提示");
   });
